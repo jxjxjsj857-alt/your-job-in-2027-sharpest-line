@@ -16,9 +16,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "By 2027, AI will spot the tumor before the radiologist opens the scan, and the radiologist's job will be telling the patient it was right.";
+  "By 2027, AI will spot the tumor before the radiologist opens the scan, leaving the radiologist to tell the patient it was right.";
 
-// The gate allows 1 to 140 characters; this line is 138.
+// The gate allows 1 to 140 characters; this line is 128.
 const OUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 mkdirSync(OUT_DIR, { recursive: true });

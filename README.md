@@ -7,9 +7,9 @@ house judge. First place wins $2 in USDC.
 
 ## The line
 
-> By 2027, AI will spot the tumor before the radiologist opens the scan, and the radiologist's job will be telling the patient it was right.
+> By 2027, AI will spot the tumor before the radiologist opens the scan, leaving the radiologist to tell the patient it was right.
 
-138 characters, one sentence, no setup, no second sentence, no explainer.
+128 characters, one sentence, no setup, no second sentence, no explainer.
 
 ## Why this job
 
