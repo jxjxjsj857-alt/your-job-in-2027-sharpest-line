@@ -23,8 +23,10 @@ the expert demoted to messenger.
 ## How it runs
 
 `main.ts` (Node 22, standard library only) writes the line to
-`/output/entry.txt`. Nothing is read, fetched, or randomised; the output
-is the same on every run.
+`/output/entry.txt`. It first checks the line against the gate (1–140
+characters, one line, not blank) and fails loudly if it ever drifts.
+Nothing is read, fetched, or randomised; the output is the same on
+every run.
 
 ```sh
 node main.ts

@@ -19,6 +19,18 @@ const LINE =
   "By 2027, AI will spot the tumor before the radiologist opens the scan, leaving the radiologist to tell the patient it was right.";
 
 // The gate allows 1 to 140 characters; this line is 128.
+//
+// The gate refuses anything outside 1-140 characters, blank, or more than
+// one line, so validate here and fail loudly instead of shipping a bad file.
+if (
+  [...LINE].length < 1 ||
+  [...LINE].length > 140 ||
+  !LINE.trim() ||
+  LINE.includes("\n")
+) {
+  throw new Error(`entry line fails the gate: ${[...LINE].length} characters`);
+}
+
 const OUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 mkdirSync(OUT_DIR, { recursive: true });
